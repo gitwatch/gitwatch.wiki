@@ -1,3 +1,3 @@
 Welcome to the gitwatch wiki!
 
-How to install gitwatch as a service on Debian with supervisord.
+[Install gitwatch as a service on Debian with supervisord.](https://github.com/nevik/gitwatch/wiki/gitwatch-as-a-service-on-Debian-with-supervisord).
