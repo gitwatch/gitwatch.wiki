@@ -81,3 +81,10 @@ Add the following line to `/etc/rc.conf`
 The gitwatch rc script will monitor `/etc` and `/usr/local/etc` by default.  To change which directories are watched, tune the _gitwatch_targets_  variable in `/etc/rc.conf`:
 
     gitwatch_targets="/etc /usr/local/etc /some/other/directory"
+
+
+### Using rc script
+* Start: `sudo service gitwatch start`
+* Stop: `sudo service gitwatch stop`
+* Restart: `sudo service gitwatch restart`
+* Get current status: `service gitwatch status`
