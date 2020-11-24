@@ -25,9 +25,13 @@ Each target directory monitored by gitwatch needs a git repository.  If there is
 
     cd /etc
     sudo git init
+    sudo git add .
+    sudo git commit -m 'Initial Creation'
     #
     cd /usr/local/etc
     sudo git init
+    sudo git add .
+    sudo git commit -m 'Initial Creation'
 
 
 ### Create gitwatch rc script
