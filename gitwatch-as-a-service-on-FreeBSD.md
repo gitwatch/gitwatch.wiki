@@ -5,6 +5,7 @@ bash, git, and inotify-tools are required by gitwatch
 
     sudo pkg install bash git inotify-tools
 
+
 ### Install gitwatch
 I installed gitwatch in _/opt/gitwatch/bin_ to keep it separate from programs installed with ports/packages in _/usr/local_
     
@@ -17,6 +18,17 @@ I installed gitwatch in _/opt/gitwatch/bin_ to keep it separate from programs in
     #
     sudo chown -R root:wheel /opt/gitwatch
     sudo chmod -R go=u-w /opt/gitwatch
+
+
+### Create git repositories in gitwatch target directories
+Each target directory monitored by gitwatch needs a git repository.  If there isn't an existing repository, create one by running `git init` in each target directory. 
+
+    cd /etc
+    sudo git init
+    #
+    cd /usr/local/etc
+    sudo git init
+
 
 ### Create gitwatch rc script
 Create the following script named `gitwatch` in  `/usr/local/etc/rc.d/`.  The _command_ and _PATH_ variables may need to be adjusted if gitwatch.sh, bash, git, or inotifywait are installed in other directories.
